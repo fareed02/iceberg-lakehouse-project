@@ -1,0 +1,15 @@
+# Spark / Iceberg
+*.log
+*.parquet
+*.avro
+*.json
+
+# Docker volumes
+warehouse/
+spark-events/
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
